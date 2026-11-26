@@ -14,8 +14,11 @@ Currently going deep on LiveKit Agents.
 
 ### Stack
 **Speech:** NeMo, Wav2Vec 2.0, Silero VAD, streaming ASR
+
 **Inference:** Triton Inference Server, NVIDIA NIM, Docker
+
 **Agents & RAG:** LangGraph, LangChain, BAML, OpenAI API, Neo4j, pgvector, FAISS
+
 **Real-time & backend:** LiveKit (WebRTC), FastAPI, SSE, PostgreSQL, Next.js
 
 ### Elsewhere
